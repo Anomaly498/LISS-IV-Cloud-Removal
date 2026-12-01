@@ -1,0 +1,28 @@
+{
+  "evaluation_type": "in-sample synthetic-cloud RGB evaluation; not a generalization estimate",
+  "dataset": "EuroSAT RGB subset (Sentinel-2; not LISS-IV)",
+  "checkpoint": "outputs/eurosat_15_epoch_run/checkpoints/best.pt",
+  "checkpoint_epoch": 12,
+  "checkpoint_training_seed": 42,
+  "split": {
+    "rule": "reproduced train.py random.Random(seed=42), validation_fraction=0.2",
+    "training_images": 80,
+    "validation_images": 20,
+    "evaluated_training_images": 10
+  },
+  "preprocessing": {
+    "image_size": 64,
+    "tensor_range": "[0, 1]",
+    "device": "cpu"
+  },
+  "fixed_synthetic_corruption_seed": 2026,
+  "aggregation": "arithmetic mean of 10 per-image MAE values and 10 per-image PSNR values; both cloudy and reconstructed outputs compared to the same clean target",
+  "average_cloudy_input_mae": 0.08296153843402862,
+  "average_reconstruction_mae": 0.0508493859320879,
+  "mae_improvement_pct_from_averages": 38.70727702027422,
+  "average_cloudy_input_psnr_db": 17.717990016937257,
+  "average_reconstruction_psnr_db": 24.009656715393067,
+  "psnr_difference_db": 6.29166669845581,
+  "images_improved_mae": 7,
+  "images_improved_psnr": 10
+}

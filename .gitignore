@@ -1,0 +1,70 @@
+# Python environments, caches, and temporary files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+*.temp
+*.log
+
+# Local editor/agent state and OS metadata
+.agents/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/secrets.toml
+*.pem
+*.key
+*.p12
+
+# Keep only the small, attributed EuroSAT sample in raw data.
+data/raw/*
+!data/raw/eurosat_rgb_subset/
+data/raw/eurosat_rgb_subset/*
+!data/raw/eurosat_rgb_subset/ATTRIBUTION.txt
+!data/raw/eurosat_rgb_subset/manifest.csv
+!data/raw/eurosat_rgb_subset/*/
+data/raw/eurosat_rgb_subset/*/*
+!data/raw/eurosat_rgb_subset/*/*.jpg
+
+# Processed data is generated locally.
+data/processed/
+
+# Keep selected demonstration artifacts; omit duplicate and redundant runs.
+outputs/*
+!outputs/controlled_evaluation/
+!outputs/eurosat_5_epoch_run/
+!outputs/eurosat_15_epoch_run/
+!outputs/reconstructions/
+
+outputs/controlled_evaluation/*
+!outputs/controlled_evaluation/per_image_metrics.csv
+!outputs/controlled_evaluation/summary.json
+!outputs/controlled_evaluation/sample_*.png
+
+outputs/eurosat_5_epoch_run/*
+!outputs/eurosat_5_epoch_run/training_log.csv
+
+outputs/eurosat_15_epoch_run/*
+!outputs/eurosat_15_epoch_run/training_log.csv
+!outputs/eurosat_15_epoch_run/checkpoints/
+outputs/eurosat_15_epoch_run/checkpoints/*
+!outputs/eurosat_15_epoch_run/checkpoints/best.pt
+
+outputs/reconstructions/*
+!outputs/reconstructions/eurosat_15_epoch_demo.png
+
+# Model exports/checkpoints are large unless explicitly allowed above.
+*.pt
+*.pth
+*.ckpt
+*.onnx
+!/outputs/eurosat_15_epoch_run/checkpoints/best.pt

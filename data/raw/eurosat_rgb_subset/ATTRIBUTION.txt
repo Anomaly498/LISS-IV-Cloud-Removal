@@ -1,0 +1,6 @@
+EuroSAT RGB subset (100 images; 10 per class), sampled from the train split of mteb/eurosat-rgb.
+Source mirror: https://huggingface.co/datasets/mteb/eurosat-rgb
+Original dataset: https://github.com/phelber/EuroSAT
+The EuroSAT repository states the dataset is licensed under MIT; consult its LICENSE and the Copernicus Sentinel Data Terms when redistributing or publishing results.
+Citation: Helber, P. et al. (2019), EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification, IEEE JSTARS.
+These are Sentinel-2 EuroSAT RGB chips, not LISS-IV images.
