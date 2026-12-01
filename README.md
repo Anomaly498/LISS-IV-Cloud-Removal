@@ -2,7 +2,7 @@
 
 ## Live Demo
 
-🚀 [Try the Cloud Reconstruction Demo](https://liss-iv-cloud-removal-mpjpsyjctd42nrlp6dokiz.streamlit.app/)
+🚀 [Try the Cloud Reconstruction Demo](https://liss-iv-cloud-removal-mjpyszjctd42nrlp6dokiz.streamlit.app/)
 
 > **Prototype status:** this repository currently contains a small synthetic-cloud RGB reconstruction baseline. It does not yet implement a GAN or diffusion model, has not been validated on real cloud cover, and has not been tested with LISS-IV imagery.
 
